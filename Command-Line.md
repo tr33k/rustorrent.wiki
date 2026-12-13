@@ -4,15 +4,14 @@
 rustorrent [OPTIONS] <FILE.torrent | magnet:?...>...
 ```
 
-With piped output, or with `--ui`, `--quiet` or `--no-input`, rustorrent downloads what it is given and exits.
+rustorrent downloads what it is given, then seeds until you stop it. Use `--no-seed` to exit on completion.
 Several torrents may be given; they share the speed limits.
 
 ## Examples
 
 ```sh
-rustorrent --ui plain -o downloads file.torrent        # download, then exit
-rustorrent --ui plain "magnet:?xt=urn:btih:HASH"       # quote magnet links
-rustorrent --ui plain --seed file.torrent              # keep seeding until interrupted
+rustorrent --no-seed -o downloads file.torrent         # download, then exit
+rustorrent "magnet:?xt=urn:btih:HASH"                  # quote magnet links
 rustorrent --ui plain --seed-ratio 2 file.torrent      # seed to a ratio of 2, then exit
 rustorrent --list-files file.torrent                   # show a torrent's files
 rustorrent --ui json file.torrent                      # machine-readable progress
@@ -20,7 +19,7 @@ rustorrent --ui json file.torrent                      # machine-readable progre
 
 ## Commands while running
 
-Outside the interactive client, type a command and press Enter, or pipe commands to standard input.
+Type a command and press Enter, or pipe commands to standard input.
 `--no-input` turns this off.
 
 | Command | Action |

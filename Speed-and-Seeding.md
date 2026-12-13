@@ -17,7 +17,8 @@ A very low upload limit can also slow downloads, because peers favour those who 
 
 | Option | Default | Description |
 |---|---|---|
-| `--seed` | off | Command line only: keep seeding after completion until interrupted |
+| `--seed` | on | Keep seeding after completion until interrupted |
+| `--no-seed` | off | Exit as soon as the download completes |
 | `--seed-ratio R` | none | Stop after uploading R times the size of the wanted files, for example `2` or `1.5` |
 | `--seed-time T` | none | Stop after seeding for this long |
 | `--seed-idle T` | none | Stop after nothing has been uploaded for this long |
@@ -26,6 +27,5 @@ A very low upload limit can also slow downloads, because peers favour those who 
 `T` is a time such as `30s`, `45m`, `12h`, `2d` or `1h30m`.
 
 - The first rule that is met stops the torrent.
-- On the command line any `--seed-*` rule implies `--seed`, and the program exits when every torrent has stopped.
-- The interactive client seeds until you quit. A torrent stopped by a rule shows **Finished**; press `p` to start it again.
+- With a `--seed-*` rule, the program exits when every torrent has stopped.
 - The clocks stand still while a torrent is paused.

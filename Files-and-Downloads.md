@@ -4,7 +4,7 @@
 
 | Option | Default | Description |
 |---|---|---|
-| `-o`, `--output DIR` | Interactive client: your Downloads folder. Command line: the current folder | Folder to save to. Created if missing |
+| `-o`, `--output DIR` | The current folder | Folder to save to. Created if missing |
 
 A torrent writes the file names it declares inside this folder and replaces existing files of the same name.
 

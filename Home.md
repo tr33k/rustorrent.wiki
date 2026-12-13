@@ -9,7 +9,6 @@ install it, use it and configure every setting.
 |---|---|
 | [Installation](Installation) | Requirements, building, updating and removing |
 | [Quick Start](Quick-Start) | Your first download in a few minutes |
-| [Interactive Client](Interactive-Client) | The screen, the keys and what is remembered |
 | [Command Line](Command-Line) | One-off downloads and scripting |
 
 ## Settings reference

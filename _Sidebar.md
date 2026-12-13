@@ -3,7 +3,6 @@
 **Getting started**
 - [Installation](Installation)
 - [Quick Start](Quick-Start)
-- [Interactive Client](Interactive-Client)
 - [Command Line](Command-Line)
 
 **Settings**
